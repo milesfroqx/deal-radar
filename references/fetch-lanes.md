@@ -16,7 +16,11 @@
 
 ## NodeSeek
 
-走公开 RSS `https://rss.nodeseek.com/`，解析标题、链接、发布时间。RSS 失败才搜索兜底并标漏扫
+先走公开 RSS `https://rss.nodeseek.com/`，带正常浏览器 User-Agent，失败隔几秒重试一次。还不行就分三车道搜索蒸馏，不要只搜一词：
+- `site:nodeseek.com 免费 OR 白嫖 OR 限时`
+- `site:nodeseek.com VPS 免费 OR 优惠`
+- `site:nodeseek.com AI 订阅 OR 额度`
+搜索兜底标 search-ok 并记漏扫，RSS 成功标 RSS
 
 ## V2EX
 

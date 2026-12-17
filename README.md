@@ -148,3 +148,4 @@ deal-radar/
 ## License
 
 MIT
+- LINUX DO、NodeSeek 最新流直连可能被站点拦下，这时只能搜索兜底，刷新报告会如实标漏扫，不装作扫全了

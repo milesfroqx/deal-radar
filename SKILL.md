@@ -1,17 +1,15 @@
 ---
 name: deal-radar
-description: 羊毛雷达 — scan LINUX DO, NodeSeek, V2EX, 小众软件, Product Hunt and Hacker News for deals/tools that can be claimed, saved on, or turned into copy; filter with rules first, AI-review only survivors, classify, and push bare entries only. Muse-only, designed to work with a radar space and a separate copy library. Use when scanning for deals, refreshing the radar, or judging if an item is worth writing.
+description: 羊毛雷达 — scan LINUX DO, NodeSeek, V2EX, 小众软件, Product Hunt and Hacker News for deals/tools that can be claimed or saved on; filter with rules first, AI-review only survivors, classify, and push bare entries only. Muse-only, designed to work with a radar space. Use when scanning for deals or refreshing the radar.
 ---
 # 羊毛雷达
 
-定位：为选题库供货。雷达只干四件：扫、筛、分、推条目。不写文案，文案是选题库的事
+定位：自己扫羊毛。雷达只干四件：扫、筛、分、推条目
 
 ## 分工
 
 - 技能管方法：扫筛分推的口径、进板标准、验收方式
 - 雷达空间管存和看：条目、看板、星标、结果反馈
-- 选题库管成品：写好的文案只放那里
-- 三者不混。雷达不囤成品，选题库不囤标题
 
 ## 扫
 
@@ -32,7 +30,7 @@ description: 羊毛雷达 — scan LINUX DO, NodeSeek, V2EX, 小众软件, Produ
 - 须有官方链接或可核实来源
 - 永不收：纯提问求助、二手转让出租、中转 API 推广、拉人头返利、来源不明
 - 问题帖优先拦。标题有“分享”“开源”也不能豁免，本质是提问就拦
-- 关键词打分、噪声过滤、羊毛 / 工具分类、可写分、跨源去重都在这一层
+- 关键词打分、噪声过滤、羊毛 / 工具分类、价值分、跨源去重都在这一层
 
 第二层才是 AI 二审：
 
@@ -40,10 +38,10 @@ description: 羊毛雷达 — scan LINUX DO, NodeSeek, V2EX, 小众软件, Produ
 - 审三件事：真假福利、领取方式、质量
 - 硬上限：每天最多 30 次，每轮刷新最多 10 次，失败也计入额度
 - 超额或失败就保留规则估算并如实标注，不装作审过
-- 待二审条目不可写、不可推
+- 待二审条目不可推
 - 在 Muse 空间里走平台内置推理能力，不需要自备 OpenRouter key，也不用 Pi
 
-判断一条能不能写，过三关：
+判断一条值不值得领，过三关：
 
 1. 读者能得多少利说得清
 2. 步骤三步内说得完
@@ -57,7 +55,7 @@ description: 羊毛雷达 — scan LINUX DO, NodeSeek, V2EX, 小众软件, Produ
 - 12 类：AI 订阅、Crypto、U 卡、海外银行、VPS、软件、游戏、视频会员、购物数码、课程、生活权益、其他
 - 按适配分排序：大陆可用性、门槛（实名 / 绑卡 / 充值）、实际价值、时效
 - 同一活动跨来源合并为一条。标题不同但官方入口相同，算一条
-- 已写过选题库的标重复，不再推
+- 已领过的标重复，不再推
 - “快到期”只认真实截止时间或名额限制，不按帖子年龄推断
 
 卡片固定 12 项，缺项写“待确认”，不猜：
@@ -77,11 +75,11 @@ description: 羊毛雷达 — scan LINUX DO, NodeSeek, V2EX, 小众软件, Produ
 
 ## 推
 
-- 只有能写的才推。值钱但写不出花样的，不推
-- 只推条目：标题 + 链接，不带文案，不带长说明
+- 只有真能领、真能省的才推
+- 只推条目：标题 + 链接，不带长说明
 - 顶级羊毛（高分，且有名额限制或临近截止）直接发主聊天
 - 其余只进板，不打扰
-- 挑中写文案时，把条目送进选题库，雷达这边只记录已送状态
+- 挑中一条就星标，领取前回官网核实规则、截止、名额
 
 ## 常驻大鱼
 

@@ -1,8 +1,8 @@
 # Deal Radar
 
-**A Muse-only deal radar: scan, filter, classify, push — only what can be claimed, saved on, or written about**
+**A Muse-only deal radar: scan, filter, classify, push — only what can be claimed or saved on**
 
-Deal Radar is not another aggregator that dumps every forum post into a list. It is a workflow that actually runs inside Muse: the skill holds the judgment rules, the radar space holds entries and the board, and a separate copy library holds finished posts. Each part does one job
+Deal Radar is not another aggregator that dumps every forum post into a list. It is a workflow that actually runs inside Muse: the skill holds the judgment rules, the radar space holds entries and the board
 
 > Rules first, model only sees survivors. No OpenRouter key, no Pi required
 
@@ -28,7 +28,6 @@ AI second review: authenticity · claim method · quality (max 30/day, 10/run)
         ↓
 Radar space board: 7-day retention · fit-score order · standing big fish tracked separately
         ↓  you pick one
-Copy library: finished posts only. The radar never writes copy
 ```
 
 ## Rules that matter
@@ -55,7 +54,7 @@ Deals and tools are kept apart, across 12 categories: AI subscriptions, Crypto, 
 
 Filtering has two layers:
 
-1. **Rules, no model cost**: keyword scoring, question gate, noise filter, deal/tool classification, writable score, cross-source dedupe, rule-estimated review dimensions
+1. **Rules, no model cost**: keyword scoring, question gate, noise filter, deal/tool classification, value score, cross-source dedupe, rule-estimated review dimensions
 2. **Model, survivors only**: distilling search results into entries, standing-offer scans and terms monitoring, AI second review
 
 The AI second review has a hard cap: **30 per day, 10 per refresh run**, failures included. Over the cap, entries keep their rule estimate and are labeled as such. Entries awaiting review cannot be written or pushed
@@ -85,8 +84,7 @@ Use the deal-radar skill to build me a deal radar space:
 scan LINUX DO, NodeSeek, V2EX, Xiaozhong Software, Product Hunt, and Hacker News every 30 minutes,
 rules first, AI second review capped at 30 per day,
 keep entries for 7 days, standing big fish on a separate board,
-push only entries that can be claimed, saved on, or written about,
-and send copy work to the copy library, never write copy inside the radar
+push only entries that can be claimed or saved on
 ```
 
 The space blueprint, action list, and acceptance checks are in [`references/space-blueprint.md`](references/space-blueprint.md). A copy-paste install prompt is in [`references/install-prompt.md`](references/install-prompt.md)

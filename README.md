@@ -150,3 +150,4 @@ deal-radar/
 MIT
 - LINUX DO 走 https://linux.do/latest.rss、NodeSeek 走 https://rss.nodeseek.com/ 的公开 RSS，不要直连网页最新流；RSS 也拿不到时才搜索兜底并标漏扫
 - 一次真实试装记录见 [`examples/demo-run.md`](examples/demo-run.md)
+抓取细则见 references/fetch-lanes.md，照着写不要自己发明扫法

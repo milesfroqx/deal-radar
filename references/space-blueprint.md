@@ -89,4 +89,4 @@
 - 星标、已领、踩坑都能记回看板
 - 7 天外条目自动清理，常驻大鱼和已领条目不受影响
 - 每轮状态说清扫了哪几站、新增几条、推了几条、漏了哪站
-- LINUX DO、NodeSeek 最新流直连可能 403，只能搜索兜底时标漏扫
+- LINUX DO 用 https://linux.do/latest.rss、NodeSeek 用 https://rss.nodeseek.com/ 公开 RSS；直连网页最新流会被 403，RSS 失败才搜索兜底并标漏扫

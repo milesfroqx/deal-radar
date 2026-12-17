@@ -104,3 +104,4 @@ description: 羊毛雷达 — scan LINUX DO, NodeSeek, V2EX, 小众软件, Produ
 每轮报清楚：扫了哪几站、新增几条、推了几条。漏扫的站明说，不装全扫了
 
 验收案例：2026-12-03 晚，一个能低价买 Gemini 的脚本在社区爆火，雷达完全没扫到；次日事后定向搜索也定位不到。这类快讯要在还热时接住，不能靠转发，也不能靠事后搜索
+- 数据源入口：LINUX DO 用 https://linux.do/latest.rss，NodeSeek 用 https://rss.nodeseek.com/，不要直连网页最新流

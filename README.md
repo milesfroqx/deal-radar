@@ -148,4 +148,4 @@ deal-radar/
 ## License
 
 MIT
-- LINUX DO、NodeSeek 最新流直连可能被站点拦下，这时只能搜索兜底，刷新报告会如实标漏扫，不装作扫全了
+- LINUX DO 走 https://linux.do/latest.rss、NodeSeek 走 https://rss.nodeseek.com/ 的公开 RSS，不要直连网页最新流；RSS 也拿不到时才搜索兜底并标漏扫
